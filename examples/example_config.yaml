@@ -1,0 +1,19 @@
+# Example scrape configuration for Scrape & Report
+name: "Hacker News Top Stories"
+urls:
+  - "https://news.ycombinator.com/"
+selectors:
+  title: ".titleline > a::text"
+  score: ".score::text"
+  link: ".titleline > a::attr(href)"
+schedule: "0 */6 * * *"  # every 6 hours (optional)
+
+# Optional email delivery
+# email:
+#   smtp_host: "smtp.gmail.com"
+#   smtp_port: 587
+#   username: "you@gmail.com"
+#   password: "app-password-here"
+#   from_addr: "you@gmail.com"
+#   to_addrs:
+#     - "recipient@example.com"
